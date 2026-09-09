@@ -1,7 +1,6 @@
 # Hi 👋, I'm Sri Santhi Samineni
 
-### AI & ML Engineer | Azure & AWS | Databricks | PySpark | SQL | ETL/ELT Pipelines | Machine Learning | Data Lakehouse | M.S. Computer Science
-
+### AI/ML Engineer | Machine Learning | Python | SQL | AWS | PyTorch | Data Engineering | MLOps | M.S. Computer Science
 🎓 M.S. Computer Science @ Western New England University (GPA: 3.28)
 
 💼  AI & ML Engineer@ vLab Systems LLC
